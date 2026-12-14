@@ -23,4 +23,4 @@ Everything is tracked live on **[Open Orbit](https://abdelhaleemahmed.github.io/
 | [Circuitpedia](https://abdelhaleemahmed.github.io/circuitpedia/) | Electronics toolbox in the browser: 23 calculators, a camera resistor-band reader, and a learning centre in English and Arabic |
 | [slimv](https://github.com/abdelhaleemahmed/slimv) | Shrink video libraries without visible quality loss |
 
-**Elsewhere:** [Portfolio](https://abdelhaleemahmed.github.io/) · [Blog](https://abdelhaleemahmed.github.io/blog/) · [Tutorials](https://abdelhaleemahmed.github.io/interactive-tutorials/) · [LinkedIn](https://www.linkedin.com/in/ahmed-abdelhaleem-ahmed-abdallah-b0766b69)
+**Elsewhere:** [Portfolio](https://abdelhaleemahmed.github.io/) · [Blog](https://abdelhaleemahmed.github.io/blog/) · [Tutorials](https://abdelhaleemahmed.github.io/interactive-tutorials/) · [YouTube: System Archaeology](https://www.youtube.com/@SystemArchaeology) · [LinkedIn](https://www.linkedin.com/in/ahmed-abdelhaleem-ahmed-abdallah-b0766b69)
