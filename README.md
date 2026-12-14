@@ -19,6 +19,7 @@ Everything is tracked live on **[Open Orbit](https://abdelhaleemahmed.github.io/
 | [bmr-console](https://github.com/abdelhaleemahmed/bmr-console) | Can this machine receive a restore? Bare-metal recovery checks for Windows PE and ReaR |
 | [winpe-ssh](https://github.com/abdelhaleemahmed/winpe-ssh) | An SSH server that works inside Windows PE |
 | [vmctl](https://github.com/abdelhaleemahmed/vmctl) | Virtual machines as code across four hypervisors |
+| [circuit-draw.js](https://abdelhaleemahmed.github.io/circuit-draw/) | Draws, routes and simulates electronic schematics in the browser (MIT) |
 | [Circuitpedia](https://abdelhaleemahmed.github.io/circuitpedia/) | Electronics toolbox in the browser: 23 calculators, a camera resistor-band reader, and a learning centre in English and Arabic |
 | [slimv](https://github.com/abdelhaleemahmed/slimv) | Shrink video libraries without visible quality loss |
 
